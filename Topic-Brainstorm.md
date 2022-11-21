@@ -1,4 +1,4 @@
-- [ ] Private DNS
+- [ ] Private DNS (05.12.2022)
 - [ ] Whisper / Stable Diffusion. ML models hosting on Azure
 - [ ] Mastodon Server on Azure
 - [ ] AVS 
