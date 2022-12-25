@@ -9,3 +9,6 @@
 - [ ] AKS Fleet Manager
 - [ ] Cloud Shell into VNET
 - [ ] Azure Arc
+- [ ] Complete Workflow application publishing Twitch videos to Youtube and create website content
+- - [ ] Build a general website with login and access to Twitch
+- - [ ] Make it possible to create a connection to Youtube for upload
